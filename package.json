@@ -1,6 +1,6 @@
 {
   "name": "react-froala-wysiwyg",
-  "version": "5.6.0",
+  "version": "5.6.1-test.1",
   "description": "React component for Froala WYSIWYG HTML rich text editor.",
   "main": "index.js",
   "types": "./lib/index.d.ts",
